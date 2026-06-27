@@ -1,4 +1,4 @@
-import FormikYupValidation from "./components/Formikyupvalidation";
+import FormikYupValidation from "./components/FormikYupValidation";
 
 function App() {
   return (
